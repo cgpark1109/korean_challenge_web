@@ -8,14 +8,14 @@
   },
   "popup": {
     "active": true,
-    "title": "1,000 New Words — 2,400 Total!",
-    "message": "We added 1,000 new basic words!\nBasic Words now has 2,400 words in total.\nUse the consonant jump in the word list to find words quickly.",
+    "title": "New in 2.3: Your Language!",
+    "message": "The app now comes in 8 languages (Settings → Language).\n340 new words — over 3,300 in total — with example sentences and a New Year topic.\nDon't see them yet? Update the app in Google Play.",
     "button": "Check them out!",
-    "version": "4.0"
+    "version": "5.0"
   },
   "banner": {
     "active": true,
-    "message": "🎉 Update — 2,400 words reached! 1,000 new words added!",
+    "message": "🎉 Version 2.3 — 8 languages, 3,300+ words and example sentences!",
     "link": "words.html"
   }
 }
